@@ -57,7 +57,7 @@ An academic Database Management Systems (DBMS) project based on MySQL 8.0, focus
 - [x] Initial EER diagram
 - [x] Repository initialization
 - [x] Project directory structure
-- [ ] Development environment setup
+- [x] Development environment setup
 - [ ] Conceptual model refinement
 - [ ] Relational schema design
 - [ ] Database implementation
