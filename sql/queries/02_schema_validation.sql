@@ -1,0 +1,48 @@
+-- Project: UAV Fleet Management Database
+-- Purpose: Validate database schema and constraints
+
+USE uav_fleet_db;
+
+-- 1. List all tables
+SHOW TABLES;
+
+-- 2. List column definitions
+SELECT
+    TABLE_NAME,
+    COLUMN_NAME,
+    COLUMN_TYPE,
+    IS_NULLABLE,
+    COLUMN_KEY,
+    EXTRA
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_SCHEMA = 'uav_fleet_db'
+ORDER BY TABLE_NAME, ORDINAL_POSITION;
+
+-- 3. List all constraints
+SELECT
+    TABLE_NAME,
+    CONSTRAINT_NAME,
+    CONSTRAINT_TYPE
+FROM INFORMATION_SCHEMA.TABLE_CONSTRAINTS
+WHERE TABLE_SCHEMA = 'uav_fleet_db'
+ORDER BY TABLE_NAME, CONSTRAINT_TYPE;
+
+-- 4. List foreign key relationships
+SELECT
+    TABLE_NAME,
+    COLUMN_NAME,
+    REFERENCED_TABLE_NAME,
+    REFERENCED_COLUMN_NAME
+FROM INFORMATION_SCHEMA.KEY_COLUMN_USAGE
+WHERE TABLE_SCHEMA = 'uav_fleet_db'
+    AND REFERENCED_TABLE_NAME IS NOT NULL
+ORDER BY TABLE_NAME, COLUMN_NAME;
+
+-- 5. Check storage engines and collations
+SELECT
+    TABLE_NAME,
+    ENGINE,
+    TABLE_COLLATION
+FROM INFORMATION_SCHEMA.TABLES
+WHERE TABLE_SCHEMA = 'uav_fleet_db'
+ORDER BY TABLE_NAME;
