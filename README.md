@@ -53,17 +53,21 @@ An academic Database Management Systems (DBMS) project based on MySQL 8.0, focus
 
 ## Development Status
 
-- [x] Initial project proposal
-- [x] Initial EER diagram
-- [x] Repository initialization
-- [x] Project directory structure
-- [x] Development environment setup
-- [ ] Conceptual model refinement
-- [ ] Relational schema design
-- [ ] Database implementation
-- [ ] Testing and validation
-- [ ] Performance benchmarking
-- [ ] Final report
+- [x] GitHub Repository
+- [x] Development Environment Setup
+- [x] Conceptual Design
+- [x] Database Initialization
+- [x] Relational Mapping & Table Creation
+- [x] Normalization & Constraints
+- [ ] Synthetic Data Generation
+- [ ] Stored Procedures
+- [ ] Triggers & Audit Logs
+- [ ] Views & Analytical Queries
+- [ ] Transactions & ACID
+- [ ] Indexing & Partitioning
+- [ ] Testing & Benchmarking
+- [ ] Final EER Diagram
+- [ ] Final Report & Documentation
 
 ## Project Scope
 
@@ -76,3 +80,35 @@ Course: Database Management Systems
 Database Engine: MySQL 8.0
 
 Status: Under Development
+
+## Database Implementation Status
+
+The current database implementation includes:
+
+- 10 relational tables
+- 25 columns
+- 10 primary keys
+- 5 foreign keys
+- 12 CHECK constraints
+- 2 UNIQUE constraints
+- 29 total constraints
+
+## Normalization and Integrity
+
+- Normalization analysis up to BCNF and 4NF
+  under the stated dependency assumptions.
+- Primary and foreign key validation.
+- CHECK and NOT NULL constraint validation.
+- Specialization validation queries.
+
+## Documentation
+
+- [Relational Schema](docs/relational-schema.md)
+- [Normalization Analysis](docs/normalization-analysis.md)
+
+## Current Limitations
+
+- Specialization rules are validated but not enforced.
+- Audit records are currently inserted manually.
+- Synthetic dataset generation is pending.
+- Performance benchmarks have not been conducted.
