@@ -32,3 +32,11 @@ backups/
 
 # Temporary benchmark files
 benchmarks/temp/
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
