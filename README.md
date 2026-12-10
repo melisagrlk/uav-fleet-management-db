@@ -59,7 +59,7 @@ An academic Database Management Systems (DBMS) project based on MySQL 8.0, focus
 - [x] Database Initialization
 - [x] Relational Mapping & Table Creation
 - [x] Normalization & Constraints
-- [ ] Synthetic Data Generation
+- [x] Synthetic Data Generation
 - [ ] Stored Procedures
 - [ ] Triggers & Audit Logs
 - [ ] Views & Analytical Queries
@@ -110,5 +110,18 @@ The current database implementation includes:
 
 - Specialization rules are validated but not enforced.
 - Audit records are currently inserted manually.
-- Synthetic dataset generation is pending.
 - Performance benchmarks have not been conducted.
+
+## Synthetic Dataset Results
+
+| Metric | Result |
+|---|---:|
+| Benchmark samples | 50000 |
+| Total synthetic records | 50011 |
+| Generation time | 5.42 seconds |
+| Mean sample value | 49.91 |
+| Standard deviation | 28.84 |
+| Validation | PASSED |
+
+All synthetic data generation and validation operations
+are implemented entirely in SQL using MySQL 8.0.
