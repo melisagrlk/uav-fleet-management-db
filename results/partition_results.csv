@@ -1,0 +1,3 @@
+method,scanned_rows,returned_rows,partitions,execution_time_ms
+all_partitions,50000,3600,4,9.01
+explicit_partition_selection,21600,3600,1,3.66

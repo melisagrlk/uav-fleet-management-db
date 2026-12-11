@@ -36,10 +36,10 @@ BEGIN
     VALUES (
         'system_config',
         'UPDATE',
-        CONCAT(
+        LEFT(CONCAT(
             NEW.param_key, ': ',
             OLD.param_value, ' -> ', NEW.param_value
-        )
+        ), 255)
     );
 END$$
 

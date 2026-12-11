@@ -1,0 +1,6 @@
+run,time_without_index_ms,time_with_index_ms,value_without_index_ms,value_with_index_ms
+1,8.230,0.437,8.140,0.694
+2,8.110,0.420,29.300,3.940
+3,25.000,0.422,51.400,0.996
+4,44.500,0.472,26.200,1.200
+5,9.260,0.422,8.250,0.738
