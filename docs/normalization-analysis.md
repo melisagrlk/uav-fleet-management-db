@@ -3,9 +3,11 @@
 
 ## 1. Objective
 
-The objective of this analysis is to evaluate
-the current relational schema against 1NF, 2NF,
-3NF, BCNF, and 4NF.
+This analysis evaluates the 10 core tables
+against 1NF, 2NF, 3NF, BCNF, and 4NF.
+
+The benchmark tables are outside the scope
+of this normalization analysis.
 
 The database is an offline academic simulation
 using synthetic data.
@@ -86,7 +88,9 @@ under the stated dependency assumptions.
 
 ## 9. Assumptions and Limitations
 
-- The analysis applies to the current schema.
+- The analysis applies to the 10 core tables.
+- Specialization rules are checked by queries
+  but are not enforced by the schema.
 - Functional dependencies are based on the
   defined attribute semantics and constraints.
 - No additional non-trivial dependencies
@@ -100,8 +104,8 @@ under the stated dependency assumptions.
 
 ## 10. Conclusion
 
-The current relational schema satisfies BCNF
-and 4NF under the stated dependency assumptions.
+The 10 core tables satisfy BCNF and 4NF
+under the stated dependency assumptions.
 
 No additional decomposition is required
 based on the identified dependencies.

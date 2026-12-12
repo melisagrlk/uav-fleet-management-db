@@ -17,7 +17,9 @@ Two secondary indexes were created:
 - `idx_sample_time`
 - `idx_sample_value`
 
-The queries were executed with and without secondary indexes.
+The initial queries were tested before and after index creation.
+For repeated measurements, IGNORE INDEX was used to exclude
+the two secondary indexes without removing them.
 
 | Run | Time Without Index (ms) | Time With Index (ms) | Value Without Index (ms) | Value With Index (ms) |
 |---|---:|---:|---:|---:|
@@ -112,6 +114,8 @@ The original benchmark table contains 50,000 synthetic samples. The partitioned 
 - The benchmark dataset is independent of the telemetry table.
 - The partitioned dataset is a copy, not an independent set of measurements.
 - The system uses synthetic data and does not connect to or control real aircraft.
+- Execution times represent the final actual time of the root operation reported by EXPLAIN ANALYZE, not total client-side response time.
+- The repeated benchmark queries were executed in a fixed order.
 
 ## 7. Result Files
 

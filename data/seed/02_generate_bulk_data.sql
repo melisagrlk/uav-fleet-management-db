@@ -30,22 +30,13 @@ BEGIN
     START TRANSACTION;
 
     WHILE i < p_count DO
-
-        INSERT INTO benchmark_samples (
-            sample_time,
-            sample_value
-        )
+        INSERT INTO benchmark_samples (sample_time, sample_value)
         VALUES (
-            TIMESTAMPADD(
-                SECOND,
-                i,
-                '2026-01-01 00:00:00'
-            ),
+            TIMESTAMPADD(SECOND, i, '2026-01-01 00:00:00'),
             ROUND(RAND() * 100, 2)
         );
 
         SET i = i + 1;
-
     END WHILE;
 
     COMMIT;
